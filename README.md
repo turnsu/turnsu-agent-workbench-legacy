@@ -1,4 +1,8 @@
-# Turnsu 工作台
+# Turnsu Agent 工作台（历史归档）
+
+> **项目层级：历史归档。** 这是旧的本地 Agent 桌面工作台与 Skill OS，原仓库名为 `turnsu/turnsu-workbench`，现使用 `turnsu-agent-workbench-legacy` 标明历史用途。它不再作为新功能开发或金融研究工作台的更新基线。
+>
+> 归档保留已提交源码、分支、Issue 和 PR，供回溯与参考。未完成的开发分支和失败的检查不代表已验收功能，不会为归档而合并。以下说明记录当时的产品和构建方式，不代表当前仍维护或保证可用。
 
 Turnsu 工作台是面向企业员工的本地 Agent 工作入口。打开项目，导入或引用资料，选择本机已有的 Kimi Code、Codex、OpenCode、oh-my-pi、Pi 或 Claude Code，完成任务并核对项目文件；会话、草稿和可见结果留在本机，重开后可以继续。团队共享和云端复杂任务按客户授权启用，不是本地任务的前置条件。
 
